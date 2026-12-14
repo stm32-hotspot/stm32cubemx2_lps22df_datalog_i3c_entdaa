@@ -571,7 +571,7 @@
     "useCustomInstallPaths": true,
     "customPackPaths": [
       {
-        "packName": "STMicroelectronics.basic_stdio.2.0.0",
+        "packName": "STMicroelectronics.basic_stdio.2.1.0",
         "folder": "utilities/basic_stdio"
       },
       {
@@ -595,7 +595,7 @@
         "folder": "misc/STMicroelectronics.lps22df_hw-part.2.0.0"
       },
       {
-        "packName": "STMicroelectronics.lps22df_part_drivers.1.1.0",
+        "packName": "STMicroelectronics.lps22df_part_drivers.1.2.0",
         "folder": "part_drivers/lps22df"
       },
       {
@@ -603,7 +603,7 @@
         "folder": "misc/STMicroelectronics.led_hw-part.2.5.0"
       },
       {
-        "packName": "STMicroelectronics.led_part_drivers.2.0.0",
+        "packName": "STMicroelectronics.led_part_drivers.2.2.0",
         "folder": "part_drivers/led"
       },
       {
@@ -2117,15 +2117,15 @@ solution:
   projects:
     - project: project/c562re_iks4a1_lps22df_datalog_i3c_entdaa.cproject.yml
   packs:
-    - pack: STMicroelectronics::basic_stdio@2.0.0
+    - pack: STMicroelectronics::basic_stdio@2.1.0
     - pack: STMicroelectronics::button_hw-part@2.1.0
     - pack: STMicroelectronics::CMSIS@6.3.0
     - pack: STMicroelectronics::crystal_hw-part@2.2.0
     - pack: STMicroelectronics::esd_hw-part@2.2.0
     - pack: STMicroelectronics::lps22df_hw-part@2.0.0
-    - pack: STMicroelectronics::lps22df_part_drivers@1.1.0
+    - pack: STMicroelectronics::lps22df_part_drivers@1.2.0
     - pack: STMicroelectronics::led_hw-part@2.5.0
-    - pack: STMicroelectronics::led_part_drivers@2.0.0
+    - pack: STMicroelectronics::led_part_drivers@2.2.0
     - pack: STMicroelectronics::mcp2562fd_hw-part@2.1.0
     - pack: STMicroelectronics::nucleo-c562re_hw-board@2.1.0
     - pack: STMicroelectronics::st-link_hw-part@2.1.0
@@ -2347,7 +2347,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//MultiInstanceSWComponent",
         "id": "c4cb52b2-8fc3-44bd-b8ec-7f6bed47eae0",
-        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.0.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.0.0#LED CFG Condition",
+        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.2.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.1.0#LED CFG Condition",
         "label": "STM32CubeMX2 Config:LED",
         "expanded": true,
         "userAdded": true
@@ -2355,7 +2355,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "8fd1276c-a7d2-41f3-a7ad-795b680af703",
-        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config",
+        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config",
         "label": "STM32CubeMX2 Config:Basic stdio",
         "expanded": true,
         "userAdded": true
@@ -2411,7 +2411,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "c0b3246e-7e40-4703-8758-59b986ae63f9",
-        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:Basic stdio:Core@1.0.0#interface",
+        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:Basic stdio:Core@1.1.0#interface",
         "label": "Basic stdio:Core",
         "expanded": true,
         "userAdded": false
@@ -2419,7 +2419,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "89dab9ef-1fe7-47d6-baeb-f98d36bdd16a",
-        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.0.0#STM32 HAL UART",
+        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.1.0#STM32 HAL UART",
         "label": "Basic stdio:UART",
         "expanded": true,
         "userAdded": false
@@ -2427,7 +2427,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "da5d1519-6e8c-4c6f-a1af-8b5ab7a3e2b5",
-        "componentDescriptionId": "STMicroelectronics.lps22df_part_drivers.1.1.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LPS22DF@1.1.0#LPS22DF CFG Condition",
+        "componentDescriptionId": "STMicroelectronics.lps22df_part_drivers.1.2.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LPS22DF@1.2.0#LPS22DF CFG Condition",
         "label": "STM32CubeMX2 Config:LPS22DF",
         "expanded": true,
         "userAdded": true
@@ -2435,7 +2435,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "6579bdf8-7de2-4031-8b16-8c827b436bda",
-        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.0.0$STMicroelectronics::Board Part:LED:GPIO@1.0.0#HAL GPIO",
+        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.2.0$STMicroelectronics::Board Part:LED:GPIO@1.0.0#HAL GPIO",
         "label": "LED:GPIO",
         "expanded": true,
         "userAdded": false
@@ -2443,7 +2443,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "c2ad4b1a-8955-46fb-868d-26d9d256c06c",
-        "componentDescriptionId": "STMicroelectronics.lps22df_part_drivers.1.1.0$STMicroelectronics::Board Part:Sensor:LPS22DF Core@1.1.0#LPS22DF Core Condition",
+        "componentDescriptionId": "STMicroelectronics.lps22df_part_drivers.1.2.0$STMicroelectronics::Board Part:Sensor:LPS22DF Core@1.2.0#LPS22DF Core Condition",
         "label": "Sensor:LPS22DF Core",
         "expanded": true,
         "userAdded": false
@@ -2451,7 +2451,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "173a4906-97c5-477b-a915-4ab911dda4ec",
-        "componentDescriptionId": "STMicroelectronics.lps22df_part_drivers.1.1.0$STMicroelectronics::Board Part:Sensor:LPS22DF IO&I3C Polling@1.1.0#LPS22DF IO I3C Polling Condition",
+        "componentDescriptionId": "STMicroelectronics.lps22df_part_drivers.1.2.0$STMicroelectronics::Board Part:Sensor:LPS22DF IO&I3C Polling@1.2.0#LPS22DF IO I3C Polling Condition",
         "label": "Sensor:I3C Polling",
         "expanded": true,
         "userAdded": false
@@ -2459,7 +2459,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "e3d60b26-1909-41a6-b327-a93ae4a506e6",
-        "componentDescriptionId": "STMicroelectronics.lps22df_part_drivers.1.1.0$STMicroelectronics::Board Part:Sensor:LPS22DF Reg@2.4.3",
+        "componentDescriptionId": "STMicroelectronics.lps22df_part_drivers.1.2.0$STMicroelectronics::Board Part:Sensor:LPS22DF Reg@2.4.3",
         "label": "Sensor:LPS22DF Reg",
         "expanded": true,
         "userAdded": false
@@ -3756,7 +3756,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.led_part_drivers.2.0.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.0.0#LED CFG Condition": [
+      "STMicroelectronics.led_part_drivers.2.2.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.1.0#LED CFG Condition": [
         {
           "index": 10,
           "instanceId": "b73efce9-9a67-4041-b8ec-c5a73edf01fb",
@@ -3783,7 +3783,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config": [
+      "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config": [
         {
           "index": 11,
           "instanceId": "7d3dfffe-5c96-42bc-b252-590ca3831822",
@@ -3806,7 +3806,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.lps22df_part_drivers.1.1.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LPS22DF@1.1.0#LPS22DF CFG Condition": [
+      "STMicroelectronics.lps22df_part_drivers.1.2.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LPS22DF@1.2.0#LPS22DF CFG Condition": [
         {
           "index": 12,
           "instanceId": "19bb0b90-b457-4dde-84e9-e82cf1e99d66",
@@ -3826,7 +3826,7 @@ solution:
                   },
                   "i3cAddress": {
                     "sa0Pad": "LPS22DF_I2C_ADD_H",
-                    "address": "0x6A"
+                    "address": "0x5D"
                   },
                   "i3cDynamicAddress": {
                     "address": 48
@@ -4177,11 +4177,11 @@ project:
   components:
     - component: STMicroelectronics::Application:stm32cubemx2_templates&no os@2.1.0
     - component: STMicroelectronics::Board Part:LED:GPIO@1.0.0
-    - component: STMicroelectronics::Board Part:Sensor:LPS22DF Core@1.1.0
-    - component: STMicroelectronics::Board Part:Sensor:LPS22DF IO&I3C Polling@1.1.0
+    - component: STMicroelectronics::Board Part:Sensor:LPS22DF Core@1.2.0
+    - component: STMicroelectronics::Board Part:Sensor:LPS22DF IO&I3C Polling@1.2.0
     - component: STMicroelectronics::Board Part:Sensor:LPS22DF Reg@2.4.3
-    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:LPS22DF@1.1.0
-    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.0.0
+    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:LPS22DF@1.2.0
+    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.1.0
     - component: STMicroelectronics::CMSIS:CORE@6.2.0
     - component: STMicroelectronics::Device:Startup@2.1.0
     - component: STMicroelectronics::Device:STM32 HAL:Core@2.0.0
@@ -4221,8 +4221,8 @@ project:
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.1.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:System@2.1.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0
-    - component: STMicroelectronics::Utility:Basic stdio:Core@1.0.0
-    - component: STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.0.0
+    - component: STMicroelectronics::Utility:Basic stdio:Core@1.1.0
+    - component: STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.1.0
     - component: STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0
     - component: STMicroelectronics::Utility:STM32CubeMX2 Config:syscalls@1.0.0
     - component: STMicroelectronics::Utility:syscalls&Standalone syscalls@1.0.0
@@ -4245,4 +4245,4 @@ project:
 ["Project Description"]
 workingAreaId = "86f44b46-c1bd-45e7-aa3d-bae4d9837639"
 version = "1"
-mx2Version = "1.1.0"
+mx2Version = "1.2.0"

@@ -79,7 +79,7 @@ No specific debug tips.
 
 ## __6. See Also__
 
-More information about LPS22DF part driver can be found in the [LPS22DF Part Driver](https://dev.st.com/stm32cube-docs/part-drivers-lps22df/1.1.0/en/index.html)
+More information about LPS22DF part driver can be found in the [LPS22DF Part Driver](https://dev.st.com/stm32cube-docs/part-drivers-lps22df/1.2.0/en/index.html)
 
 More information about the STM32 ecosystem can be found in the [STM32 MCU Developer Zone](https://www.st.com/content/st_com/en/stm32-mcu-developer-zone.html).
 
